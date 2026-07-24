@@ -1,7 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30332446/README.md)
-# UNet-TPH-YOLO
-
-这是基于 UNet 与 TPH-YOLO 的智能医学软件——毛囊密度检测算法（Calculation of follicle density）。
 
 ## 项目简介<div align="center">
 
