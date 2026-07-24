@@ -1,0 +1,22 @@
+# 模型权重(见 README 百度网盘链接)
+/tphyolov5.pt
+*.pt
+*.pth
+
+# 运行输出
+/SAVE/
+/output/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
